@@ -1,0 +1,230 @@
+[
+  {
+    "category": "Классический кофе",
+    "items": [
+      {
+        "name": "Эспрессо",
+        "price": 160,
+        "measure": "35 мл",
+        "description": "Плотный шот с нотами какао и красного яблока.",
+        "photo": "espresso-cup",
+        "popular": false
+      },
+      {
+        "name": "Американо",
+        "price": 190,
+        "measure": "200 мл",
+        "description": "Двойной эспрессо с горячей водой.",
+        "photo": "americano",
+        "popular": false
+      },
+      {
+        "name": "Капучино",
+        "price": 230,
+        "measure": "250 мл",
+        "description": "Эспрессо с молоком и плотной пеной.",
+        "photo": "cappuccino",
+        "popular": true
+      },
+      {
+        "name": "Флэт уайт",
+        "price": 260,
+        "measure": "180 мл",
+        "description": "Двойной эспрессо и тонкий слой молочной пены.",
+        "photo": "flat-white",
+        "popular": true
+      }
+    ],
+    "id": "classic"
+  },
+  {
+    "category": "Авторские напитки",
+    "items": [
+      {
+        "name": "Раф ванильный",
+        "price": 290,
+        "measure": "300 мл",
+        "description": "Эспрессо, сливки и мягкая ваниль.",
+        "photo": "vanilla-raf",
+        "popular": true
+      },
+      {
+        "name": "Латте с фиником",
+        "price": 300,
+        "measure": "300 мл",
+        "description": "Молоко, эспрессо и финиковый сироп.",
+        "photo": "date-latte",
+        "popular": false
+      },
+      {
+        "name": "Раф с халвой",
+        "price": 320,
+        "measure": "300 мл",
+        "description": "Сливочный кофе с кунжутной халвой.",
+        "photo": "halva-raf",
+        "popular": false
+      },
+      {
+        "name": "Какао с корицей",
+        "price": 270,
+        "measure": "280 мл",
+        "description": "Тёмное какао на молоке с щепоткой корицы.",
+        "photo": "cinnamon-cocoa",
+        "popular": false
+      }
+    ],
+    "id": "signature"
+  },
+  {
+    "category": "Чай и матча",
+    "items": [
+      {
+        "name": "Матча латте",
+        "price": 310,
+        "measure": "300 мл",
+        "description": "Японская матча со вспененным молоком.",
+        "photo": "matcha",
+        "popular": true
+      },
+      {
+        "name": "Жасминовый чай",
+        "price": 230,
+        "measure": "400 мл",
+        "description": "Зелёный чай с лёгким ароматом жасмина.",
+        "photo": "jasmine-tea",
+        "popular": false
+      },
+      {
+        "name": "Гречишный чай",
+        "price": 230,
+        "measure": "400 мл",
+        "description": "Поджаренная татарская гречиха с ореховым ароматом.",
+        "photo": "buckwheat-tea",
+        "popular": false
+      },
+      {
+        "name": "Облепиховый чай",
+        "price": 290,
+        "measure": "400 мл",
+        "description": "Облепиха, апельсин и веточка розмарина.",
+        "photo": "sea-buckthorn-tea",
+        "popular": false
+      }
+    ],
+    "id": "tea-matcha"
+  },
+  {
+    "category": "Холодные напитки",
+    "items": [
+      {
+        "name": "Айс-латте",
+        "price": 260,
+        "measure": "320 мл",
+        "description": "Эспрессо, холодное молоко и лёд.",
+        "photo": "iced-latte",
+        "popular": false
+      },
+      {
+        "name": "Эспрессо-тоник",
+        "price": 290,
+        "measure": "300 мл",
+        "description": "Эспрессо, сухой тоник и цедра лимона.",
+        "photo": "espresso-tonic",
+        "popular": false
+      },
+      {
+        "name": "Колд-брю",
+        "price": 280,
+        "measure": "250 мл",
+        "description": "Кофе холодного заваривания со льдом.",
+        "photo": "cold-brew",
+        "popular": false
+      },
+      {
+        "name": "Лимонад груша–тимьян",
+        "price": 290,
+        "measure": "330 мл",
+        "description": "Грушевое пюре, лимон и тимьян.",
+        "photo": "pear-thyme-lemonade",
+        "popular": false
+      }
+    ],
+    "id": "cold"
+  },
+  {
+    "category": "Завтраки",
+    "items": [
+      {
+        "name": "Тост с яйцом пашот",
+        "price": 420,
+        "measure": "230 г",
+        "description": "Хлеб на закваске, яйцо пашот и зелень.",
+        "photo": "breakfast",
+        "popular": false
+      },
+      {
+        "name": "Сырники со сметаной",
+        "price": 390,
+        "measure": "190 г",
+        "description": "Творожные сырники со сметаной и ягодным соусом.",
+        "photo": "syrniki",
+        "popular": false
+      },
+      {
+        "name": "Овсяная каша с грушей",
+        "price": 310,
+        "measure": "260 г",
+        "description": "Овсяные хлопья, груша и жареный миндаль.",
+        "photo": "pear-oatmeal",
+        "popular": false
+      },
+      {
+        "name": "Гранола с йогуртом",
+        "price": 340,
+        "measure": "220 г",
+        "description": "Гранола, натуральный йогурт и сезонные ягоды.",
+        "photo": "yogurt-granola",
+        "popular": false
+      }
+    ],
+    "id": "breakfast"
+  },
+  {
+    "category": "Десерты и выпечка",
+    "items": [
+      {
+        "name": "Круассан миндальный",
+        "price": 280,
+        "measure": "95 г",
+        "description": "Слоёное тесто, миндальный крем и лепестки.",
+        "photo": "almond-croissant",
+        "popular": true
+      },
+      {
+        "name": "Баскский чизкейк",
+        "price": 340,
+        "measure": "125 г",
+        "description": "Сливочная середина и запечённая корочка.",
+        "photo": "basque-cheesecake",
+        "popular": true
+      },
+      {
+        "name": "Круассан сливочный",
+        "price": 210,
+        "measure": "75 г",
+        "description": "Классический круассан на сливочном масле.",
+        "photo": "butter-croissant",
+        "popular": false
+      },
+      {
+        "name": "Печенье с шоколадом",
+        "price": 170,
+        "measure": "60 г",
+        "description": "Печенье с тёмным шоколадом и морской солью.",
+        "photo": "chocolate-cookie",
+        "popular": false
+      }
+    ],
+    "id": "desserts"
+  }
+]

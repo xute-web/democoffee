@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" preserveAspectRatio="none">
+<rect width="680" height="360" fill="#e5ded1"/>
+<rect x="441" y="35" width="205" height="125" rx="24" fill="#cdd1ba"/>
+<g fill="none" stroke="#f5f1e6" stroke-width="26"><path d="M-10 73l700 198M307-15L193 370M-10 279l492-55 208-99"/></g>
+<g fill="none" stroke="#fffdf6" stroke-width="12"><path d="M-10 73l700 198M307-15L193 370M-10 279l492-55 208-99"/></g>
+<circle cx="360" cy="175" r="20" fill="#3f4932" stroke="#fffdf6" stroke-width="4"/>
+<rect x="296" y="207" width="128" height="52" fill="#f5f0e8"/>
+<g font-family="system-ui,sans-serif"><text x="360" y="243" fill="#30231d" font-size="24" font-weight="700" text-anchor="middle">MOKKO</text><text x="20" y="332" fill="#65554a" font-size="22">ул. Тёплая</text></g>
+</svg>
