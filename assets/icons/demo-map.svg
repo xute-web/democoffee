@@ -1,9 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" preserveAspectRatio="none">
-<rect width="680" height="360" fill="#e5ded1"/>
-<rect x="441" y="35" width="205" height="125" rx="24" fill="#cdd1ba"/>
-<g fill="none" stroke="#f5f1e6" stroke-width="26"><path d="M-10 73l700 198M307-15L193 370M-10 279l492-55 208-99"/></g>
-<g fill="none" stroke="#fffdf6" stroke-width="12"><path d="M-10 73l700 198M307-15L193 370M-10 279l492-55 208-99"/></g>
-<circle cx="360" cy="175" r="20" fill="#3f4932" stroke="#fffdf6" stroke-width="4"/>
-<rect x="296" y="207" width="128" height="52" fill="#f5f0e8"/>
-<g font-family="system-ui,sans-serif"><text x="360" y="243" fill="#30231d" font-size="24" font-weight="700" text-anchor="middle">MOKKO</text><text x="20" y="332" fill="#65554a" font-size="22">ул. Тёплая</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520">
+<rect width="880" height="520" fill="#e2dcce"/>
+<g fill="#bcc4aa">
+  <path d="M583 20h175l-11 104-165-12zM53 301l113-5 8 142H61zM655 296l102 6-12 125-106-9z"/>
+  <path d="M67 179h85v57H67zm439 201 83 4-5 83h-81zM803 282h77v94h-89z" opacity=".72"/>
+</g>
+<g fill="none" stroke="#e9ebdd" stroke-width="3">
+  <path d="m600 31 119 75m-114 4 23-68h106M76 315l83 98m-78 6 60-92m523-10 76 34-34 53"/>
+</g>
+<g fill="#d4caba" stroke="#c9bdab" stroke-width="1">
+  <path d="M22 24h131v28H55v23H22zm43 41h74v45H66zm-43 22h30v40H22zm80 35h62v29h-62z"/>
+  <path d="M204 27h111v27h-79v34h-32zm44 42h65v57h-65zm-47 37h29v43h-29zM354 29h81v58h-30V55h-51zm-1 77h104v42H353zm106-80 77 5-2 52-75-5zm20 72 55 4-3 42-55-4z"/>
+  <path d="m800 18 59 3-1 51-65-4zm-9 72 69 4-8 64-69-7zM588 125l51 4-3 28-52-5zm69 8 73 6-2 23-73-4z"/>
+  <path d="M19 180h32v79H19zm179 4h45v63h-48zm64 3 54 1v26h-32v37h-22zm-66 83h117v42H196zM354 178h55v59h-55zm68-1h52v29h-52zm2 42h65v27h-65zm79-36 31 2-1 72-30-1z"/>
+  <path d="m574 184 49 3-8 67-44-3zm65 7 72 5-5 42-72-5zm86 8 27 2-5 67-27-1zm58 7 72 7-2 42-77-7zm-208 72 59 3-5 34-57-5z"/>
+  <path d="M21 307h27v110H17zm173 36h47v63h-47zm64-2h46v88h-46zm77-36h82v37h-49v59h-34zm52 63 45 1v70h-48zm62-58h69v53h-68zm-2 72h36v55h-36zm86-46 61 5-4 27-55-3z"/>
+  <path d="m664 443 72 5-4 47-71-4zm104-42 91 6v34l-96-7zm11 53 80 6v41l-83-5zm-184-17 38 4v51h-43zm-89 45 71 3v35h-71zM15 470h121v35H16zm143-11h96v48h-96zm120 6h85v42h-83zm104-7h89v47h-89z"/>
+</g>
+<g fill="none" stroke="#cbbfae" stroke-linejoin="round">
+  <path d="M-25 160c177 2 328-1 470 2 147 3 287 16 460 39M333-20l-1 227-19 312m258-548-15 247-40 301M-18 287l351-15 222 6 355 20M-20 458l350-13 197-4 382 30" stroke-width="34"/>
+  <path d="M171-20l-2 201 16 329M764-20l-10 203-19 337M-20 116l184 3m390-10 202 15M345 356l194 10M12 435h166" stroke-width="17"/>
+  <path d="M-25 160c177 2 328-1 470 2 147 3 287 16 460 39M333-20l-1 227-19 312m258-548-15 247-40 301M-18 287l351-15 222 6 355 20M-20 458l350-13 197-4 382 30" stroke="#f9f6ef" stroke-width="29"/>
+  <path d="M171-20l-2 201 16 329M764-20l-10 203-19 337M-20 116l184 3m390-10 202 15M345 356l194 10M12 435h166" stroke="#f9f6ef" stroke-width="13"/>
+</g>
+<g fill="#695646" font-family="system-ui,sans-serif" font-size="12" letter-spacing=".65">
+  <text x="204" y="164">Садовая улица</text>
+  <text x="623" y="181" transform="rotate(5 623 181)">Садовая улица</text>
+  <text x="198" y="282" transform="rotate(-2 198 282)">Тёплая улица</text>
+  <text x="580" y="286" transform="rotate(3 580 286)">Тёплая улица</text>
+  <text x="203" y="451" transform="rotate(-2 203 451)">Липовый переулок</text>
+  <text x="587" y="451" transform="rotate(5 587 451)">Липовый переулок</text>
+  <text x="337" y="112" transform="rotate(-90 337 112)">Почтовая улица</text>
+  <text x="541" y="396" transform="rotate(-82 541 396)">Тихий переулок</text>
+  <text x="623" y="77" fill="#505c40" letter-spacing="1.1">Садовый сквер</text>
+</g>
 </svg>

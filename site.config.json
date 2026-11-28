@@ -1,5 +1,6 @@
 {
-  "baseUrl": null,
+  "baseUrl": "https://xute-web.github.io/democoffee/",
   "indexable": false,
+  "demoHours": "Ежедневно, 08:00–21:00",
   "cafe": null
 }

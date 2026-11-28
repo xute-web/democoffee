@@ -7,110 +7,301 @@
 <title>MOKKO Coffee — спешелти-кофейня</title>
 <meta name="description" content="MOKKO Coffee — спешелти-кофейня со свежей выпечкой и завтраками.">
 <meta name="robots" content="noindex">
+<link rel="canonical" href="https://xute-web.github.io/democoffee/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOKKO Coffee">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="MOKKO Coffee — спешелти-кофейня">
+<meta property="og:description" content="MOKKO Coffee — спешелти-кофейня со свежей выпечкой и завтраками.">
+<meta property="og:url" content="https://xute-web.github.io/democoffee/">
+<meta property="og:image" content="https://xute-web.github.io/democoffee/assets/images/hero.webp">
+<meta property="og:image:alt" content="Чашка кофе и круассан на столе">
 <!-- /build:seo -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/responsive.css">
-<script type="module" src="js/main.js"></script>
+<link rel="stylesheet" href="css/editorial-home.css"><script type="module" src="js/main.js"></script>
+<script type="module" src="js/popular.js"></script>
+<script type="module" src="js/atmosphere.js"></script>
+<script type="module" src="js/reviews.js"></script>
 </head>
-<body>
+<body class="mokko-home">
 <a class="skip" href="#main">К содержанию</a>
-<header class="site-header"><div class="wrap header-row">
+<header class="site-header"><div class="header-surface"><div class="wrap header-row">
 <a class="brand" href="./"><img src="assets/icons/mokko-wordmark-dark.svg" alt="MOKKO" width="120" height="31"><span>COFFEE</span></a>
-<button class="icon toggle" type="button" aria-expanded="false" aria-controls="primary" aria-label="Открыть навигацию"><span aria-hidden="true"></span></button>
-<nav class="primary" id="primary" aria-label="Основная навигация">
+<button class="icon toggle" type="button" aria-expanded="false" aria-controls="home-drawer" aria-haspopup="dialog" aria-label="Открыть навигацию"><span aria-hidden="true"></span></button>
+<nav class="primary" id="primary" aria-label="Основная навигация"><div class="nav-links">
 <a href="menu.html">Меню<span aria-hidden="true">→</span></a>
 <a href="#about">О нас<span aria-hidden="true">→</span></a>
 <a href="#atmosphere">Атмосфера<span aria-hidden="true">→</span></a>
-<a href="#loyalty">Лояльность<span aria-hidden="true">→</span></a>
+<a href="#reviews">Отзывы<span aria-hidden="true">→</span></a>
 <a href="#contacts">Контакты<span aria-hidden="true">→</span></a>
-<a class="button header-find" href="#contacts">Найти кофейню</a>
+</div><a class="button header-find" href="#contacts"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Найти кофейню</a>
 </nav>
-</div></header>
+</div></div></header>
+<dialog class="home-drawer" id="home-drawer" aria-label="Навигация MOKKO Coffee">
+<div class="drawer-top">
+<a class="brand" href="./"><img src="assets/icons/mokko-wordmark-dark.svg" alt="MOKKO" width="120" height="31"><span>COFFEE</span></a>
+<button class="icon drawer-close" type="button" aria-label="Закрыть навигацию">×</button>
+</div>
+<p class="drawer-hours"><!-- build:hours -->
+Ежедневно, 08:00–21:00
+<!-- /build:hours --></p>
+</dialog>
 <main id="main" tabindex="-1">
-<section class="hero wrap" aria-labelledby="hero-title">
-<div>
-<h1 id="hero-title">Хороший день<br> начинается<br> с кофе.</h1>
-<p>Спешелти-кофейня со свежей выпечкой и завтраками.</p>
-<div class="hours"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 3"/></svg>Ежедневно, 08:00–21:00</div>
-<div class="hero-actions"><a class="button" href="menu.html">Смотреть меню</a><a class="button outline" href="#contacts">Как нас найти</a></div>
+<section class="hero editorial-hero" aria-labelledby="hero-title">
+<div class="wrap editorial-hero-layout">
+<div class="editorial-hero-copy">
+<p class="hero-kicker">Спешелти-кофейня</p>
+<h1 id="hero-title"><span class="hero-line"><span>Хороший день</span></span> <span class="hero-line"><span>начинается</span></span> <span class="hero-line"><span>с <em>кофе.</em></span></span></h1>
+<p class="hero-intro">Свежий кофе, авторские напитки и любимая выпечка каждый день.</p>
+<div class="hours"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 3"/></svg><!-- build:hours -->
+Ежедневно, 08:00–21:00
+<!-- /build:hours --></div>
+<div class="hero-actions"><a class="button" href="menu.html">Смотреть меню <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><a class="button outline" href="#contacts"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Как нас найти</a></div>
 </div>
 <picture>
-  <source media="(max-width: 680px)" srcset="assets/images/hero-small.webp">
+  <source media="(max-width: 767px)" srcset="assets/images/hero-small.webp">
   <img src="assets/images/hero.webp" alt="Кофе и круассан на столе у окна" fetchpriority="high">
 </picture>
+</div>
 </section>
 <section class="popular wrap" aria-labelledby="popular-title">
-<h2 id="popular-title">Ваши любимые вкусы</h2>
-<div class="popular-grid" data-popular>
+<div class="popular-heading">
+<h2 id="popular-title"><span>Ваши любимые вкусы</span></h2>
+<div class="popular-controls" hidden>
+<button class="icon" type="button" data-popular-step="-1" aria-label="Предыдущие позиции" aria-controls="popular-items"><span aria-hidden="true">←</span></button>
+<button class="icon" type="button" data-popular-step="1" aria-label="Следующие позиции" aria-controls="popular-items"><span aria-hidden="true">→</span></button>
+</div>
+</div>
+<div class="popular-grid" id="popular-items" data-popular tabindex="0" role="group" aria-label="Популярные позиции">
 <!-- build:popular -->
-<article class="popular-item">
-<img src="assets/images/cappuccino.webp" alt="" width="94" height="94" loading="lazy">
-<div><div class="item-line"><h3>Капучино</h3><strong>230 ₽</strong></div>
-<p class="item-description">Эспрессо с молоком и плотной пеной.</p></div>
+<article class="popular-item popular-featured" data-product="vanilla-raf">
+<div class="popular-photo"><img src="assets/images/vanilla-raf.webp" alt="" width="94" height="94" draggable="false">
+<span class="popular-badge">Хит</span></div>
+<div class="popular-card-content popular-summary"><h3>Раф ванильный</h3><div class="popular-details"><span>300 мл</span><strong>290 ₽</strong></div></div>
+<div class="popular-card-content popular-info"><h3>Раф ванильный</h3><p class="item-description">Эспрессо, сливки и мягкая ваниль.</p><div class="popular-details"><span>300 мл</span><strong>290 ₽</strong></div></div>
+<button class="popular-select" type="button" aria-label="Выбрать: Раф ванильный" hidden></button>
 </article>
-<article class="popular-item">
-<img src="assets/images/flat-white.webp" alt="" width="94" height="94" loading="lazy">
-<div><div class="item-line"><h3>Флэт уайт</h3><strong>260 ₽</strong></div>
-<p class="item-description">Двойной эспрессо и тонкий слой молочной пены.</p></div>
+<article class="popular-item" data-product="matcha">
+<div class="popular-photo"><img src="assets/images/matcha.webp" alt="" width="94" height="94" draggable="false">
+</div>
+<div class="popular-card-content popular-summary"><h3>Матча латте</h3><div class="popular-details"><span>300 мл</span><strong>310 ₽</strong></div></div>
+<div class="popular-card-content popular-info"><h3>Матча латте</h3><p class="item-description">Японская матча со вспененным молоком.</p><div class="popular-details"><span>300 мл</span><strong>310 ₽</strong></div></div>
+<button class="popular-select" type="button" aria-label="Выбрать: Матча латте" hidden></button>
 </article>
-<article class="popular-item">
-<img src="assets/images/vanilla-raf.webp" alt="" width="94" height="94" loading="lazy">
-<div><div class="item-line"><h3>Раф ванильный</h3><strong>290 ₽</strong></div>
-<p class="item-description">Эспрессо, сливки и мягкая ваниль.</p></div>
+<article class="popular-item" data-product="almond-croissant">
+<div class="popular-photo"><img src="assets/images/almond-croissant.webp" alt="" width="94" height="94" draggable="false">
+</div>
+<div class="popular-card-content popular-summary"><h3>Круассан миндальный</h3><div class="popular-details"><span>95 г</span><strong>280 ₽</strong></div></div>
+<div class="popular-card-content popular-info"><h3>Круассан миндальный</h3><p class="item-description">Слоёное тесто, миндальный крем и лепестки.</p><div class="popular-details"><span>95 г</span><strong>280 ₽</strong></div></div>
+<button class="popular-select" type="button" aria-label="Выбрать: Круассан миндальный" hidden></button>
 </article>
-<article class="popular-item">
-<img src="assets/images/matcha.webp" alt="" width="94" height="94" loading="lazy">
-<div><div class="item-line"><h3>Матча латте</h3><strong>310 ₽</strong></div>
-<p class="item-description">Японская матча со вспененным молоком.</p></div>
+<article class="popular-item" data-product="basque-cheesecake">
+<div class="popular-photo"><img src="assets/images/basque-cheesecake.webp" alt="" width="94" height="94" draggable="false">
+</div>
+<div class="popular-card-content popular-summary"><h3>Баскский чизкейк</h3><div class="popular-details"><span>125 г</span><strong>340 ₽</strong></div></div>
+<div class="popular-card-content popular-info"><h3>Баскский чизкейк</h3><p class="item-description">Сливочная середина и запечённая корочка.</p><div class="popular-details"><span>125 г</span><strong>340 ₽</strong></div></div>
+<button class="popular-select" type="button" aria-label="Выбрать: Баскский чизкейк" hidden></button>
 </article>
-<article class="popular-item">
-<img src="assets/images/almond-croissant.webp" alt="" width="94" height="94" loading="lazy">
-<div><div class="item-line"><h3>Круассан миндальный</h3><strong>280 ₽</strong></div>
-<p class="item-description">Слоёное тесто, миндальный крем и лепестки.</p></div>
+<article class="popular-item" data-product="cappuccino">
+<div class="popular-photo"><img src="assets/images/cappuccino.webp" alt="" width="94" height="94" draggable="false">
+</div>
+<div class="popular-card-content popular-summary"><h3>Капучино</h3><div class="popular-details"><span>250 мл</span><strong>230 ₽</strong></div></div>
+<div class="popular-card-content popular-info"><h3>Капучино</h3><p class="item-description">Эспрессо с молоком и плотной пеной.</p><div class="popular-details"><span>250 мл</span><strong>230 ₽</strong></div></div>
+<button class="popular-select" type="button" aria-label="Выбрать: Капучино" hidden></button>
 </article>
-<article class="popular-item">
-<img src="assets/images/basque-cheesecake.webp" alt="" width="94" height="94" loading="lazy">
-<div><div class="item-line"><h3>Баскский чизкейк</h3><strong>340 ₽</strong></div>
-<p class="item-description">Сливочная середина и запечённая корочка.</p></div>
+<article class="popular-item" data-product="flat-white">
+<div class="popular-photo"><img src="assets/images/flat-white.webp" alt="" width="94" height="94" draggable="false">
+</div>
+<div class="popular-card-content popular-summary"><h3>Флэт уайт</h3><div class="popular-details"><span>180 мл</span><strong>260 ₽</strong></div></div>
+<div class="popular-card-content popular-info"><h3>Флэт уайт</h3><p class="item-description">Двойной эспрессо и тонкий слой молочной пены.</p><div class="popular-details"><span>180 мл</span><strong>260 ₽</strong></div></div>
+<button class="popular-select" type="button" aria-label="Выбрать: Флэт уайт" hidden></button>
 </article>
 <!-- /build:popular -->
 </div>
-<a class="button outline" href="menu.html">Всё меню</a>
+<div class="popular-footer">
+<button class="icon popular-autoplay" type="button" aria-label="Приостановить автопрокрутку" hidden><span aria-hidden="true"></span></button>
+<div class="popular-indicators" role="group" aria-label="Выбор позиции" hidden></div>
+<a class="button outline" href="menu.html">Всё меню <span aria-hidden="true">→</span></a>
+</div>
 </section>
-<section class="about" aria-labelledby="about"><div class="wrap">
-<img src="assets/images/barista.webp" alt="Бариста наливает молоко в чашку кофе" loading="lazy">
-<div><h2 id="about" tabindex="-1">Больше, чем<br> просто кофе</h2>
-<p>Подбираем зерно за вкус и аромат, готовим на хорошем молоке и привозим свежую выпечку к открытию. У стойки можно обсудить кофе с бариста, а у окна — спокойно позавтракать.</p></div>
-</div></section>
+<section class="about" aria-labelledby="about">
+<div class="wrap about-layout">
+<div class="about-intro">
+<p class="about-kicker"><span>От зерна до чашки</span></p>
+<h2 id="about" tabindex="-1"><span class="about-title-line"><span>Искусство</span></span> <span class="about-title-line"><em>хорошего кофе.</em></span></h2>
+<p class="about-lead">От выбора зерна до последнего штриха молочной пенки — каждая деталь имеет значение. Мы раскрываем характер кофе и готовим каждую чашку с вниманием к вкусу.</p>
+</div>
+<figure class="about-figure">
+<div class="about-photo">
+<div class="about-photo-motion"><img src="assets/images/barista.webp" alt="Бариста наливает молоко из питчера в чашку кофе" width="617" height="617" loading="lazy"></div>
+</div>
+<figcaption><span>MOKKO COFFEE</span><span>Приготовлено вручную</span></figcaption>
+</figure>
+<div class="about-details">
+<ol class="about-steps" role="list">
+<li><span class="about-step-number" aria-hidden="true">01</span><div class="about-step-copy">
+<h3>Выбираем зерно</h3>
+<p>Подбираем зерно по вкусовому профилю, раскрывая характер каждого сорта.</p>
+</div></li>
+<li><span class="about-step-number" aria-hidden="true">02</span><div class="about-step-copy">
+<h3>Настраиваем вкус</h3>
+<p>Работаем с помолом и экстракцией, чтобы найти баланс сладости, кислотности и аромата.</p>
+</div></li>
+<li><span class="about-step-number" aria-hidden="true">03</span><div class="about-step-copy">
+<h3>Готовим для вас</h3>
+<p>От классического эспрессо до авторских напитков — каждую чашку готовим с вниманием к деталям.</p>
+</div></li>
+</ol>
+<a class="about-menu" href="menu.html"><span>Открыть кофейное меню</span><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a>
+</div>
+</div>
+</section>
 <section class="atmosphere wrap" aria-labelledby="atmosphere">
+<div class="atmosphere-heading">
 <h2 id="atmosphere" tabindex="-1">Атмосфера</h2>
-<div class="gallery-grid">
-<button type="button" data-photo="0" aria-label="Открыть фото «Зал у окна»"><img src="assets/images/interior-thumb.webp" data-full-src="assets/images/interior.webp" alt="Зал у окна" loading="lazy"></button>
-<button type="button" data-photo="1" aria-label="Открыть фото «Кофейная стойка»"><img src="assets/images/counter-thumb.webp" data-full-src="assets/images/counter.webp" alt="Кофейная стойка" loading="lazy"></button>
-<button type="button" data-photo="2" aria-label="Открыть фото «За приготовлением»"><img src="assets/images/espresso-thumb.webp" data-full-src="assets/images/espresso.webp" alt="За приготовлением" loading="lazy"></button>
-<button type="button" data-photo="3" aria-label="Открыть фото «Выпечка»"><img src="assets/images/pastries-thumb.webp" data-full-src="assets/images/pastries.webp" alt="Выпечка" loading="lazy"></button>
-<button type="button" data-photo="4" aria-label="Открыть фото «Столик на солнце»"><img src="assets/images/table-thumb.webp" data-full-src="assets/images/table.webp" alt="Столик на солнце" loading="lazy"></button>
-<button type="button" data-photo="5" aria-label="Открыть фото «Керамика и дерево»"><img src="assets/images/ceramics-thumb.webp" data-full-src="assets/images/ceramics.webp" alt="Керамика и дерево" loading="lazy"></button>
+<div class="atmosphere-arrows" role="group" aria-label="Переключение фотографий" hidden>
+<button class="icon atmosphere-control" type="button" data-gallery-step="-1" aria-controls="atmosphere-photos" aria-label="Предыдущая фотография"><span aria-hidden="true">←</span></button>
+<button class="icon atmosphere-control" type="button" data-gallery-step="1" aria-controls="atmosphere-photos" aria-label="Следующая фотография"><span aria-hidden="true">→</span></button>
+</div>
+</div>
+<div class="gallery-grid" id="atmosphere-photos" role="group" aria-label="Фотографии кофейни">
+<div class="gallery-row">
+<button type="button" data-photo="0" aria-pressed="true" aria-label="Выбрать фото «Зал у окна»"><img src="assets/images/interior-thumb.webp" srcset="assets/images/interior-thumb.webp 430w, assets/images/interior.webp 617w" sizes="(max-width: 700px) 94vw, (max-width: 1536px) 46vw, 702px" alt="Зал у окна" loading="lazy"></button>
+<button type="button" data-photo="1" aria-label="Выбрать фото «Кофейная стойка»"><img src="assets/images/counter-thumb.webp" srcset="assets/images/counter-thumb.webp 430w, assets/images/counter.webp 617w" sizes="(max-width: 700px) 94vw, (max-width: 1536px) 46vw, 702px" alt="Кофейная стойка" loading="lazy"></button>
+<button type="button" data-photo="2" aria-label="Выбрать фото «Приготовление эспрессо»"><img src="assets/images/espresso-thumb.webp" srcset="assets/images/espresso-thumb.webp 430w, assets/images/espresso.webp 617w" sizes="(max-width: 700px) 94vw, (max-width: 1536px) 46vw, 702px" alt="Приготовление эспрессо" loading="lazy"></button>
+</div>
+<div class="gallery-row">
+<button type="button" data-photo="3" aria-label="Выбрать фото «Свежие круассаны»"><img src="assets/images/pastries-thumb.webp" srcset="assets/images/pastries-thumb.webp 430w, assets/images/pastries.webp 617w" sizes="(max-width: 700px) 94vw, (max-width: 1536px) 46vw, 702px" alt="Свежие круассаны" loading="lazy"></button>
+<button type="button" data-photo="4" aria-label="Выбрать фото «Столик у окна»"><img src="assets/images/table-thumb.webp" srcset="assets/images/table-thumb.webp 430w, assets/images/table.webp 617w" sizes="(max-width: 700px) 94vw, (max-width: 1536px) 46vw, 702px" alt="Столик у окна" loading="lazy"></button>
+<button type="button" data-photo="5" aria-label="Выбрать фото «Керамическая посуда»"><img src="assets/images/ceramics-thumb.webp" srcset="assets/images/ceramics-thumb.webp 430w, assets/images/ceramics.webp 617w" sizes="(max-width: 700px) 94vw, (max-width: 1536px) 46vw, 702px" alt="Керамическая посуда" loading="lazy"></button>
+</div>
+</div>
+<div class="atmosphere-footer" hidden>
+<div class="atmosphere-segments" role="group" aria-label="Выбор фотографии"></div>
+<button class="icon atmosphere-control atmosphere-pause" type="button" aria-label="Приостановить автопрокрутку фотографий"><span aria-hidden="true"></span></button>
 </div>
 </section>
-<section class="loyalty" aria-labelledby="loyalty"><div class="wrap">
-<div><h2 id="loyalty" tabindex="-1">Каждая шестая чашка — в подарок</h2><p>Демонстрационная акция</p><button class="button" type="button" data-dialog="loyalty-dialog">Как это работает</button></div>
-<div class="loyalty-card" aria-label="Кофейная карта, 5 отметок из 6">
-<div><img src="assets/icons/mokko-wordmark-dark.svg" alt="MOKKO" width="120" height="31"><span>Кофейная карта</span></div>
-<ol aria-hidden="true"><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>✓</li><li>6</li></ol>
-<small>5 отметок из 6 в примере</small>
+<section class="reviews" aria-labelledby="reviews">
+<div class="wrap">
+<header class="reviews-heading">
+<div>
+<p class="reviews-kicker">Гости о MOKKO</p>
+<h2 id="reviews" tabindex="-1"><span class="reviews-title-line"><span>Ваши слова —</span></span> <span class="reviews-title-line"><em>наше вдохновение.</em></span></h2>
 </div>
-</div></section>
-<section class="contacts wrap" aria-labelledby="contacts">
-<div><h2 id="contacts" tabindex="-1">Контакты</h2>
-<p class="address">ул. Тёплая, 12</p>
-<p>Демонстрационный адрес</p>
-<p><strong>Ежедневно, 08:00–21:00</strong></p>
-<p>Телефон · демо-заглушка</p>
-<p>Telegram / VK · после настройки</p></div>
-<figure><figcaption>Демонстрационная схема</figcaption>
-<img src="assets/icons/demo-map.svg" width="680" height="360" alt="Условная схема расположения MOKKO на улице Тёплой" loading="lazy"></figure>
+<button class="reviews-pause" type="button" aria-controls="review-wall" hidden><span class="reviews-pause-icon" aria-hidden="true"></span><span>Пауза</span></button>
+</header>
+<div class="reviews-wall" id="review-wall" role="group" aria-label="Отзывы гостей" tabindex="0">
+<div class="reviews-column" tabindex="0"><div class="reviews-track"><div class="reviews-group">
+<figure class="review-card review-card--olive">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Потрясающее место для неспешного утра. Кофе, интерьер, музыка — всё идеально сочетается.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/anna.webp" width="33" height="33" alt="" loading="lazy">Анна</figcaption>
+</figure>
+<figure class="review-card review-card--outline">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Отличное место, чтобы поработать за чашкой флэт уайта. Очень приятная атмосфера.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/alexander.webp" width="33" height="33" alt="" loading="lazy">Александр</figcaption>
+</figure>
+<figure class="review-card review-card--beige">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Невероятно вкусные круассаны и ароматный кофе. Обязательно вернусь!»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/maria.webp" width="33" height="33" alt="" loading="lazy">Мария</figcaption>
+</figure>
+<figure class="review-card review-card--olive">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Каждая деталь создаёт ощущение уюта. Теперь это моя любимая кофейня.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/ekaterina.webp" width="33" height="33" alt="" loading="lazy">Екатерина</figcaption>
+</figure>
+</div></div></div>
+<div class="reviews-column" tabindex="0"><div class="reviews-track"><div class="reviews-group">
+<figure class="review-card review-card--beige">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Особенно понравился ванильный раф. Бариста помогли выбрать напиток, и он оказался именно таким, как я хотел.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/dmitry.webp" width="33" height="33" alt="" loading="lazy">Дмитрий</figcaption>
+</figure>
+<figure class="review-card review-card--olive">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Люблю приходить сюда утром, садиться у окна и наслаждаться кофе. Очень атмосферное место.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/sofia.webp" width="33" height="33" alt="" loading="lazy">София</figcaption>
+</figure>
+<figure class="review-card review-card--outline">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Свежая выпечка, красивый интерьер и приятное обслуживание. Отличное начало дня.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/alina.webp" width="33" height="33" alt="" loading="lazy">Алина</figcaption>
+</figure>
+<figure class="review-card review-card--beige">
+<span class="review-stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span>
+<blockquote><p>«Хороший кофе без лишней суеты. Уютное место для встреч с друзьями.»</p></blockquote>
+<figcaption><img class="review-avatar" src="assets/images/reviews/maxim.webp" width="33" height="33" alt="" loading="lazy">Максим</figcaption>
+</figure>
+</div></div></div>
+</div>
+<progress class="reviews-progress" aria-label="Положение в списке отзывов" max="1" value="0" hidden></progress>
+<p class="reviews-note">Отзывы приведены для демонстрации.</p>
+</div>
+</section>
+<section class="contacts" aria-labelledby="contacts">
+<div class="wrap">
+<header class="contacts-heading">
+<p class="contacts-kicker"><span>Ждём вас в гости</span></p>
+<h2 id="contacts" tabindex="-1"><span class="contacts-title">Заглядывайте <em>на кофе.</em></span></h2>
+</header>
+<div class="contacts-layout">
+<div class="contacts-details">
+<dl class="contact-list">
+<div class="contact-row" style="--contact-order: 0">
+<dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Наш адрес</dt>
+<dd><!-- build:contact-address -->
+ул. Тёплая, 12 <small>Демонстрационный адрес</small>
+<!-- /build:contact-address --></dd>
+</div>
+<div class="contact-row" style="--contact-order: 1">
+<dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Часы работы</dt>
+<dd><!-- build:contact-hours -->
+Ежедневно, 08:00–21:00
+<!-- /build:contact-hours --></dd>
+</div>
+<div class="contact-row" style="--contact-order: 2">
+<dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-1.5 2a13 13 0 0 1-7.5-7.5L9 8Z"/></svg>Позвонить нам</dt>
+<dd><!-- build:contact-phone -->
+<span class="contact-unavailable">Номер пока не указан</span>
+<!-- /build:contact-phone --></dd>
+</div>
+<div class="contact-row" style="--contact-order: 3">
+<dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-3.7-.8L4 21l1.6-4.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 12h7"/></svg>Мы в социальных сетях</dt>
+<dd><!-- build:contact-socials -->
+<span class="contact-unavailable">Telegram</span> · <span class="contact-unavailable">ВКонтакте</span>
+<!-- /build:contact-socials --></dd>
+</div>
+</dl>
+<div class="contact-route">
+<!-- build:contact-route -->
+<details><summary class="contact-route-action">Построить маршрут<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></summary><p>Адрес демонстрационный. Маршрут появится после подключения реального адреса кофейни.</p></details>
+<!-- /build:contact-route -->
+</div>
+</div>
+<figure class="contact-map">
+<div class="contact-map-frame">
+<img src="assets/icons/demo-map.svg" width="880" height="520" alt="Условная схема квартала вокруг улицы Тёплой" loading="lazy">
+<!-- build:contact-map-link -->
+<a class="contact-map-link" href="https://yandex.ru/maps/">Яндекс Карты <span aria-hidden="true">↗</span></a>
+<!-- /build:contact-map-link -->
+<span class="contact-map-attribution">Демонстрационная схема</span>
+<div class="contact-map-location">
+<span class="contact-map-pin">
+<svg viewBox="0 0 52 58" width="52" height="58" fill="none" aria-hidden="true">
+<path d="M26 55c-4-6-23-19-23-31a23 23 0 0 1 46 0c0 12-19 25-23 31Z" fill="#3D4730" stroke="#F3EEE5" stroke-width="2"/>
+<path d="M15 18h17v7a8.5 8.5 0 0 1-17 0Zm17 1h3a3 3 0 0 1 0 6h-3M14 36h20m-13-22 1-3m4 3 1-3" stroke="#F3EEE5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</span>
+</div>
+</div>
+<figcaption class="contact-map-label"><strong>MOKKO COFFEE</strong><span>ул. Тёплая, 12</span></figcaption>
+</figure>
+</div>
+</div>
 </section>
 </main>
 <footer class="footer"><div class="wrap">
@@ -118,29 +309,17 @@
 <nav aria-label="Навигация в подвале"><a href="menu.html">Меню</a>
 <a href="#about">О нас</a>
 <a href="#atmosphere">Атмосфера</a>
-<a href="#loyalty">Лояльность</a>
+<a href="#reviews">Отзывы</a>
 <a href="#contacts">Контакты</a></nav>
-<div class="footer-contact"><strong>ул. Тёплая, 12 · демо</strong><br>Ежедневно, 08:00–21:00</div></div>
+<div class="footer-contact"><strong>ул. Тёплая, 12 · демо</strong><br><!-- build:hours -->
+Ежедневно, 08:00–21:00
+<!-- /build:hours --></div></div>
 <div class="footer-bottom"><a href="#privacy" data-dialog="privacy">Политика конфиденциальности</a><span>© MOKKO Coffee</span><span>Демонстрационный проект</span></div>
 </div></footer>
 <dialog class="sheet" id="privacy" aria-labelledby="privacy-title">
 <button class="icon close" type="button" aria-label="Закрыть" data-close>×</button>
 <h2 id="privacy-title" tabindex="-1">Политика конфиденциальности</h2>
 <p>MOKKO Coffee — демонстрационный сайт. На этих страницах нет форм сбора персональных данных.</p>
-<button class="button" type="button" data-close>Закрыть</button>
-</dialog>
-<dialog class="gallery-dialog" id="gallery" aria-label="Фотогалерея MOKKO">
-<button type="button" class="icon close" aria-label="Закрыть галерею" data-close autofocus>×</button>
-<div class="gallery-view">
-<button type="button" class="icon previous" aria-label="Предыдущая фотография">←</button>
-<figure><img alt=""><figcaption aria-live="polite"><span data-caption></span><small data-count></small></figcaption></figure>
-<button type="button" class="icon next" aria-label="Следующая фотография">→</button>
-</div></dialog>
-<dialog class="sheet" id="loyalty-dialog" aria-labelledby="loyalty-title">
-<button class="icon close" type="button" aria-label="Закрыть" data-close>×</button>
-<h2 id="loyalty-title" tabindex="-1">Условия демонстрационной акции</h2>
-<p>За каждую чашку — одна отметка.<br>Соберите пять отметок, и шестая чашка будет в подарок.</p>
-<p class="demo-note">Условия приведены для демонстрации.</p>
 <button class="button" type="button" data-close>Закрыть</button>
 </dialog>
 </body>
